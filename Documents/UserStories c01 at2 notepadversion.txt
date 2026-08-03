@@ -1,0 +1,13 @@
+SMART WASTE MANAGEMENT SYSTEM
+
+User Stories
+
+1. As a citizen, I want to know if a waste bin is full so that I can use another nearby bin.
+
+2. As a waste collector, I want to receive notifications when bins are full so that I can collect waste on time.
+
+3. As an administrator, I want to monitor all smart bins from a dashboard so that I can manage waste collection efficiently.
+
+4. As a system administrator, I want to manage user accounts so that only authorized users can access the system.
+
+5. As a manager, I want reports on waste collection so that I can improve operational efficiency.
