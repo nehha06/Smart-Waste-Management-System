@@ -1,0 +1,16 @@
+Product Backlog
+
+Priority 1
+- User Login
+- Smart Bin Monitoring
+- IoT Sensor Integration
+
+Priority 2
+- Dashboard
+- AI Overflow Prediction
+- Notifications
+
+Priority 3
+- Reports
+- Route Optimization
+- User Management
