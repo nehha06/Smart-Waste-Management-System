@@ -1,0 +1,9 @@
+Sprint 1 Goal:
+Develop the core monitoring system.
+
+Sprint Tasks:
+- Design login module
+- Develop dashboard
+- Connect IoT sensors
+- Display waste levels
+- Test dashboard
