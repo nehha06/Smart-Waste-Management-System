@@ -1,0 +1,3 @@
+Sprint Goal
+
+Develop a functional prototype capable of monitoring waste bins, displaying real-time data, and notifying waste collection staff when bins are full.
