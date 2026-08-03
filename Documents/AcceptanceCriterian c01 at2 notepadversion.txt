@@ -1,0 +1,15 @@
+Acceptance Criteria
+
+User Story:
+As an administrator, I want to monitor waste bins.
+
+Given the administrator is logged in,
+When the dashboard is opened,
+Then all smart bins and their waste levels should be displayed.
+
+User Story:
+As a waste collector, I want to receive notifications.
+
+Given a waste bin reaches 90% capacity,
+When the sensor updates the system,
+Then the collector should receive an alert.
