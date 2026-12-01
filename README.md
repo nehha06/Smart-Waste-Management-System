@@ -30,5 +30,7 @@
 
 # Methodology:
 
-# Agile Scrum
+# Agile Scrum Methodology
+
+
 
